@@ -1,0 +1,30 @@
+:root { color-scheme: light dark; --fg: #1a1a1a; --bg: #ffffff; --muted: #4a4a4a; --link: #0b4fa8; --warn-bg: #fff4ce; --warn-fg: #3d2e00; --rule: #c8c8c8; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #f0f0f0; --bg: #121212; --muted: #c4c4c4; --link: #8ab8ff; --warn-bg: #3d2e00; --warn-fg: #fff4ce; --rule: #555555; }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 44rem; padding: 1rem; font: 100%/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); overflow-wrap: break-word; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.5rem 0; }
+h2 { font-size: 1.3rem; margin-top: 2rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+a { color: var(--link); }
+.contacts { list-style: none; padding: 0; }
+.contacts li { margin: 0.5rem 0; }
+.contacts span a { display: inline-block; min-height: 1.5rem; padding: 0.2rem 0.1rem; }
+.note { color: var(--muted); font-size: 0.95rem; }
+.contacts li > a { display: inline-block; min-width: 3rem; min-height: 2.75rem; padding: 0.5rem 0.75rem; margin-inline-end: 0.5rem; font-size: 1.25rem; font-weight: 700; border: 2px solid currentColor; border-radius: 0.4rem; text-decoration: none; }
+.shelters { padding-inline-start: 1.25rem; }
+.shelters li { margin: 0.5rem 0; }
+.notice, .stale { padding: 0.75rem; border-radius: 0.4rem; background: var(--warn-bg); color: var(--warn-fg); }
+.stale p { margin: 0.25rem 0; font-weight: 700; }
+.dates, .source { color: var(--muted); font-size: 0.95rem; }
+nav button { font: inherit; min-height: 2.75rem; padding: 0.4rem 0.9rem; margin: 0 0.5rem 0.5rem 0; border: 2px solid var(--fg); border-radius: 0.4rem; background: var(--bg); color: var(--fg); cursor: pointer; }
+nav button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+article + article { margin-top: 3rem; }
+@media print {
+  nav { display: none; }
+  article[hidden] { display: block; }
+  a { color: inherit; }
+  .contacts a { border: 1px solid; }
+}

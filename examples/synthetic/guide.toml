@@ -1,0 +1,82 @@
+# Synthetic content set for tests and the build example.
+# Every name, number and address is invented. 555-0100 to 555-0199 are
+# reserved for fictional use in the North American numbering plan.
+
+[guide]
+place = "Example City (fictional)"
+version = "example-1"
+languages = ["en", "es"]
+reviewed = 2026-12-01
+review_by = 2027-06-01
+
+[[sources]]
+id = "s-ex1"
+title = "Example Source One (fictional)"
+url = "https://example.org/source-one"
+license = "Example license"
+retrieved = 2026-12-01
+
+[[sources]]
+id = "s-ex2"
+title = "Example Source Two (fictional)"
+url = "https://example.org/source-two"
+license = "Example license"
+retrieved = 2026-11-30
+
+[[contacts]]
+id = "emergency"
+number = "555-0100"
+dial = "5550100"
+text = "5550100"
+source = "s-ex1"
+reviewed = 2026-12-01
+
+[[contacts]]
+id = "helpline"
+number = "555-0101"
+dial = "5550101"
+source = "s-ex1"
+reviewed = 2026-12-01
+
+[[first_aid]]
+id = "topic-a"
+source = "s-ex2"
+pages = "1-2"
+reviewed = 2026-12-01
+
+[[first_aid]]
+id = "topic-b"
+source = "s-ex2"
+also = "s-ex1"
+also_pages = "3"
+reviewed = 2026-12-01
+
+[[shelters]]
+id = "center-1"
+name = "Example Center One"
+address = "1 Example Street"
+postcode = "00001"
+area = "North"
+accessible = true
+source = "s-ex1"
+reviewed = 2026-12-01
+
+[[shelters]]
+id = "center-2"
+name = "Example Center Two"
+address = "2 Sample Avenue"
+postcode = "00002"
+area = "South"
+accessible = false
+source = "s-ex1"
+reviewed = 2026-12-01
+
+[[shelters]]
+id = "center-3"
+name = "Example Center Three"
+address = "3 Example Street"
+postcode = "00001"
+area = "North"
+accessible = true
+source = "s-ex1"
+reviewed = 2026-12-01

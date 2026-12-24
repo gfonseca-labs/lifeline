@@ -1,0 +1,11 @@
+# NYC Open Data, Hurricane Evacuation Centers (dataset p5md-weyf), NYC Emergency Management.
+source_id = "s-nycem"
+dataset = "p5md-weyf"
+rows_url = "https://data.cityofnewyork.us/resource/p5md-weyf.json?$limit=1000&$order=bin"
+metadata_url = "https://data.cityofnewyork.us/api/views/p5md-weyf.json"
+retrieved = "2026-12-02T21:48:40Z"
+rows_updated = "2026-09-01"
+row_count = 60
+rows_sha256 = "fc775b5b8057a398abf85be16a4f5583fdc74dee4cf44419393fd6c0ac28ab90"
+# The metadata response is not stored here; this is its SHA-256 at retrieval.
+metadata_sha256 = "981e7bd90e01b99240b2bdccac219731316e9afbdf322e38eb51bab4e4b57bb0"

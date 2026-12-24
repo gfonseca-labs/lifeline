@@ -1,0 +1,96 @@
+# The first aid steps restate FEMA and IFRC guidance in our own words. The pages
+# used are in guide.toml. CPR is left out on purpose: 911 operators give those
+# instructions by phone.
+
+[page]
+language_name = "English"
+title = "Offline Emergency Guide: New York City"
+notice = "This page has not been reviewed by a clinician and is not first aid training. In an emergency, call 911."
+intro = "Emergency numbers, first aid basics and hurricane evacuation centers for New York City. This page works without an internet connection. Save it on your phone or computer."
+reviewed = "Reviewed"
+review_by = "Check for a newer version after"
+stale_warning = "This copy is past its review date. Numbers and centers may have changed. Get a newer copy when you can."
+help_heading = "Get help now"
+first_aid_heading = "First aid until help arrives"
+shelters_heading = "Hurricane evacuation centers"
+shelter_notice = "These centers open only when the City orders a hurricane evacuation. People are registered at a center and then taken to a shelter. Before you go, check nyc.gov or call 311."
+accessible_yes = "Listed as accessible"
+accessible_no = "Not listed as accessible"
+about_heading = "About this file"
+version = "Version"
+source = "Source"
+retrieved = "Retrieved"
+license = "License"
+needs_connection = "needs a connection"
+send_text = "or text"
+pages = "pages"
+
+[contacts.e911]
+label = "Emergency: police, fire, ambulance"
+note = "Call if you can. Text 911 only if you can't call. Texting works in English and Spanish."
+
+[contacts.lifeline988]
+label = "988 Suicide & Crisis Lifeline, 24 hours"
+
+[contacts.poison]
+label = "Poison Help, 24 hours, more than 100 languages"
+
+[contacts.nyc311]
+label = "NYC 311: city services and information. Not for emergencies."
+
+[contacts.nyc311-outside]
+label = "NYC 311 from outside the city, or by internet phone, TTY or video relay"
+
+[first_aid.call-911]
+title = "Call 911"
+steps = [
+  "Always call 911, even if you think someone else already has.",
+  "Put the phone on speaker so your hands are free to help.",
+  "Tell the operator where you are: the address, cross streets, the floor if you are in a building, and any signs or landmarks.",
+  "Answer the operator's questions as well as you can. It is normal to feel stressed. Take a deep breath.",
+  "Stay on the line and follow the operator's instructions.",
+]
+
+[first_aid.stay-safe]
+title = "Stay safe"
+steps = [
+  "Before you help, look, listen and smell for danger: fire, traffic, smoke, fumes or violence.",
+  "You can't help anyone if you get hurt yourself.",
+  "If the injured person is in danger where they are, such as in traffic, move them to a safer place any way you can, then call 911.",
+]
+
+[first_aid.stop-bleeding]
+title = "Stop heavy bleeding"
+steps = [
+  "If they can, ask the person to press hard on their own wound while you get ready.",
+  "Help them lie down.",
+  "Find where the blood is coming from. There may be more than one wound.",
+  "If you can, put something between your hands and the blood, such as gloves, a cloth or a plastic bag.",
+  "Press firmly and steadily, directly on the wound. Push hard, even if it hurts the person.",
+  "If blood soaks through, put more cloth on top and press harder. Don't take the first layer off.",
+  "Don't pull out anything stuck in the wound. Press around it instead.",
+  "Keep pressing until emergency responders take over. If you get tired, ask someone to take your place.",
+  "A bandage alone does not stop bleeding. Pressure does.",
+  "If the wound is on an arm or leg and pressing does not stop the bleeding, use a tourniquet if you have one. A store-bought tourniquet works best. Put it above the wound, keep pressing while you put it on, tighten it until the bleeding stops, and leave it on until responders take over. It will hurt; that is expected.",
+]
+
+[first_aid.position]
+title = "Position the injured person"
+steps = [
+  "If the person is awake, let them sit or lie in whatever position is most comfortable for them. Don't force them to lie down or sit up.",
+  "After a fall from higher than standing height, or a vehicle or bike crash, ask the person to keep as still as possible, even if they feel all right.",
+  "If the person is not awake but is breathing normally, and you don't think they hurt their neck or back, turn them onto their side and tilt their head back to keep the airway open.",
+  "If they may have hurt their neck or back, don't turn them. Keep them still, watch their breathing and follow the 911 operator's instructions. Move them only if they are in danger.",
+  "If the person is not breathing normally, or is only gasping, tell the 911 operator right away. They will tell you what to do.",
+]
+
+[first_aid.comfort]
+title = "Comfort the injured person"
+steps = [
+  "Tell them your name and ask how you can help.",
+  "Keep them calm. Tell them what you know and that help is coming.",
+  "Don't press them to talk about what happened. Listen if they want to.",
+  "Keep them warm. Cover them, and if you can, put something between them and the ground, even when it feels warm outside.",
+  "With a child, get down to their eye level and use words they understand. Help them reach a parent or caregiver.",
+  "Ask a person with a disability how you can best help, and be patient.",
+]

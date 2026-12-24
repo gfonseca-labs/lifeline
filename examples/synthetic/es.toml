@@ -1,0 +1,37 @@
+[page]
+language_name = "Español"
+title = "Guía sin conexión de ejemplo"
+notice = "Datos de ejemplo. Este archivo prueba la compilación. No es una guía de emergencia."
+intro = "Esta página funciona sin conexión a internet. Guárdela en su teléfono o computadora."
+reviewed = "Revisado"
+review_by = "Busque una versión más reciente después del"
+stale_warning = "Esta copia superó su fecha de revisión. Parte de la información puede estar desactualizada."
+help_heading = "Pida ayuda ahora"
+first_aid_heading = "Primeros auxilios"
+shelters_heading = "Centros de evacuación"
+shelter_notice = "Los centros abren solo cuando las autoridades lo anuncian. Confírmelo antes de ir."
+accessible_yes = "Figura como accesible"
+accessible_no = "No figura como accesible"
+about_heading = "Acerca de este archivo"
+version = "Versión"
+source = "Fuente"
+retrieved = "Consultado"
+license = "Licencia"
+send_text = "Enviar texto"
+pages = "páginas"
+needs_connection = "requiere conexión"
+
+[contacts.emergency]
+label = "Línea de emergencia de ejemplo"
+note = "Nota de ejemplo: envíe un texto solo si no puede llamar."
+
+[contacts.helpline]
+label = "Línea de ayuda de ejemplo"
+
+[first_aid.topic-a]
+title = "Tema de ejemplo A"
+steps = ["Paso de ejemplo uno.", "Paso de ejemplo dos."]
+
+[first_aid.topic-b]
+title = "Tema de ejemplo B"
+steps = ["Paso de ejemplo uno.", "Paso de ejemplo dos.", "Paso de ejemplo tres."]

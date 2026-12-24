@@ -1,0 +1,37 @@
+[page]
+language_name = "English"
+title = "Example Offline Guide"
+notice = "Example data. This file tests the build. It is not emergency guidance."
+intro = "This page works without a network connection. Save it on your phone or computer."
+reviewed = "Reviewed"
+review_by = "Check for a newer version after"
+stale_warning = "This copy is past its review date. Some information may be out of date."
+help_heading = "Get help now"
+first_aid_heading = "First aid"
+shelters_heading = "Evacuation centers"
+shelter_notice = "Centers open only when officials announce it. Confirm before you go."
+accessible_yes = "Listed as accessible"
+accessible_no = "Not listed as accessible"
+about_heading = "About this file"
+version = "Version"
+source = "Source"
+retrieved = "Retrieved"
+license = "License"
+send_text = "Text"
+pages = "pages"
+needs_connection = "needs a connection"
+
+[contacts.emergency]
+label = "Example emergency line"
+note = "Example note: text only if you cannot call."
+
+[contacts.helpline]
+label = "Example helpline"
+
+[first_aid.topic-a]
+title = "Example topic A"
+steps = ["Example step one.", "Example step two."]
+
+[first_aid.topic-b]
+title = "Example topic B"
+steps = ["Example step one.", "Example step two.", "Example step three."]

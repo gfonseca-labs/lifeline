@@ -1,0 +1,96 @@
+# Spanish text for the New York City guide, in the same order as en.toml.
+# Not a professional translation. A fluent speaker reviewed it against en.toml.
+
+[page]
+language_name = "Español"
+title = "Guía de emergencia sin conexión: Ciudad de Nueva York"
+notice = "Esta página no ha sido revisada por un profesional médico y no reemplaza un curso de primeros auxilios. En una emergencia, llame al 911."
+intro = "Números de emergencia, primeros auxilios básicos y centros de evacuación por huracán en la ciudad de Nueva York. Esta página funciona sin conexión a internet. Guárdela en su teléfono o computadora."
+reviewed = "Revisado"
+review_by = "Busque una versión más reciente después del"
+stale_warning = "Esta copia ya pasó su fecha de revisión. Los números y los centros pueden haber cambiado. Consiga una copia más reciente cuando pueda."
+help_heading = "Pida ayuda ahora"
+first_aid_heading = "Primeros auxilios hasta que llegue la ayuda"
+shelters_heading = "Centros de evacuación por huracán"
+shelter_notice = "Estos centros abren solo cuando la Ciudad ordena una evacuación por huracán. Las personas se registran en un centro y luego las llevan a un refugio. Antes de ir, consulte nyc.gov o llame al 311."
+accessible_yes = "Figura como accesible"
+accessible_no = "No figura como accesible"
+about_heading = "Acerca de este archivo"
+version = "Versión"
+source = "Fuente"
+retrieved = "Consultado"
+license = "Licencia"
+needs_connection = "requiere conexión"
+send_text = "o envíe un texto"
+pages = "páginas"
+
+[contacts.e911]
+label = "Emergencias: policía, bomberos, ambulancia"
+note = "Llame si puede. Envíe un texto al 911 solo si no puede llamar. Los textos funcionan en inglés y en español."
+
+[contacts.lifeline988]
+# Official Spanish name of the service, from https://988lifeline.org/es/inicio/
+label = "Línea 988 de Prevención del Suicidio y Crisis, las 24 horas"
+
+[contacts.poison]
+label = "Línea de ayuda para intoxicaciones (Poison Help), las 24 horas, en más de 100 idiomas"
+
+[contacts.nyc311]
+label = "NYC 311: servicios e información de la Ciudad. No es para emergencias."
+
+[contacts.nyc311-outside]
+label = "NYC 311 desde fuera de la ciudad, o por teléfono de internet, TTY o servicio de retransmisión por video"
+
+[first_aid.call-911]
+title = "Llame al 911"
+steps = [
+  "Llame siempre al 911, aunque crea que otra persona ya llamó.",
+  "Ponga el teléfono en altavoz para tener las manos libres y poder ayudar.",
+  "Dígale al operador dónde está: la dirección, las calles que se cruzan, el piso si está en un edificio y cualquier letrero o punto de referencia.",
+  "Responda las preguntas del operador lo mejor que pueda. Es normal sentirse nervioso. Respire hondo.",
+  "No cuelgue y siga las instrucciones del operador.",
+]
+
+[first_aid.stay-safe]
+title = "Manténgase seguro"
+steps = [
+  "Antes de ayudar, mire, escuche y huela si hay peligro: fuego, tráfico, humo, gases o violencia.",
+  "No puede ayudar a nadie si usted también se lastima.",
+  "Si la persona herida corre peligro donde está, por ejemplo en medio del tráfico, llévela a un lugar más seguro como pueda y luego llame al 911.",
+]
+
+[first_aid.stop-bleeding]
+title = "Detenga un sangrado abundante"
+steps = [
+  "Si la persona puede, pídale que presione con fuerza su propia herida mientras usted se prepara.",
+  "Ayúdela a acostarse.",
+  "Busque de dónde sale la sangre. Puede haber más de una herida.",
+  "Si puede, ponga algo entre sus manos y la sangre, como guantes, un trapo o una bolsa de plástico.",
+  "Presione con firmeza y sin parar, directamente sobre la herida. Presione fuerte, aunque le duela a la persona.",
+  "Si la sangre traspasa la tela, ponga más tela encima y presione más fuerte. No quite la primera capa.",
+  "No saque ningún objeto clavado en la herida. Presione alrededor de él.",
+  "Siga presionando hasta que el personal de emergencia se haga cargo. Si se cansa, pida a otra persona que lo reemplace.",
+  "Un vendaje por sí solo no detiene el sangrado. La presión sí.",
+  "Si la herida está en un brazo o una pierna y la presión no detiene el sangrado, use un torniquete si tiene uno. Un torniquete comprado en una tienda funciona mejor. Colóquelo más arriba de la herida, siga presionando mientras lo pone, apriételo hasta que pare el sangrado y déjelo puesto hasta que el personal de emergencia se haga cargo. Va a doler; es normal.",
+]
+
+[first_aid.position]
+title = "Coloque a la persona herida"
+steps = [
+  "Si la persona está despierta, déjela sentarse o acostarse en la posición que le resulte más cómoda. No la obligue a acostarse ni a sentarse.",
+  "Después de una caída desde más alto que la propia estatura, o de un choque de auto o de bicicleta, pídale a la persona que se mueva lo menos posible, aunque se sienta bien.",
+  "Si la persona no está despierta pero respira con normalidad, y usted no cree que se lastimó el cuello o la espalda, póngala de lado e inclínele la cabeza hacia atrás para mantener abiertas las vías respiratorias.",
+  "Si puede tener una lesión en el cuello o la espalda, no la voltee. Manténgala quieta, vigile su respiración y siga las instrucciones del operador del 911. Muévala solo si corre peligro.",
+  "Si la persona no respira con normalidad, o solo jadea, dígaselo de inmediato al operador del 911. Le dirán qué hacer.",
+]
+
+[first_aid.comfort]
+title = "Consuele a la persona herida"
+steps = [
+  "Dígale su nombre y pregúntele cómo puede ayudarla.",
+  "Manténgala tranquila. Dígale lo que sabe y que la ayuda ya viene.",
+  "No la presione para que cuente lo que pasó. Escúchela si quiere hablar.",
+  "Manténgala abrigada. Cúbrala y, si puede, ponga algo entre ella y el suelo, aunque haga calor afuera.",
+  "Con un niño, agáchese a la altura de sus ojos y use palabras que entienda. Ayúdelo a encontrar a su padre, madre o a la persona que lo cuida.",
+  "Pregúntele a una persona con discapacidad cómo puede ayudarla mejor, y tenga paciencia.",
+]

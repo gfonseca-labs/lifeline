@@ -1,0 +1,136 @@
+# New York City guide. The evacuation centers are in shelters.toml, which
+# tools/import_nycem.py writes from the city's data.
+
+[guide]
+place = "New York City"
+version = "nyc-0.1.0"
+languages = ["en", "es"]
+reviewed = 2026-12-03
+review_by = 2027-06-01
+
+[[sources]]
+id = "s-fema-uha"
+title = "FEMA, You Are the Help Until Help Arrives, web tutorial, version 1.0"
+url = "https://www.ready.gov/sites/default/files/2020-07/until-help-arrives-web-tutorial.pdf"
+license = "U.S. government publication; no copyright notice found"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-nyc-text911"
+title = "NYC Text-to-911"
+url = "https://www.nyc.gov/site/text911/index.page"
+license = "NYC.gov terms of use"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-988"
+title = "988 Suicide & Crisis Lifeline"
+url = "https://988lifeline.org/"
+license = "Service information from the 988 Lifeline website"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-poison"
+title = "Poison Help, Health Resources and Services Administration"
+url = "https://poisonhelp.hrsa.gov/"
+license = "U.S. government website"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-nyc311"
+title = "NYC311, Contact Us"
+url = "https://portal.311.nyc.gov/about-nyc-311/"
+license = "NYC.gov terms of use"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-nycem"
+title = "NYC Emergency Management, Hurricane Evacuation Centers (NYC Open Data)"
+url = "https://data.cityofnewyork.us/d/p5md-weyf"
+license = "NYC Open Data terms of use"
+retrieved = 2026-12-02
+
+[[sources]]
+id = "s-ifrc-2025"
+title = "IFRC, International First Aid, Resuscitation and Education Guidelines 2025"
+url = "https://www.ifrc.org/document/ifrc-international-first-aid-resuscitation-and-education-guidelines-2025"
+license = "IFRC 2025; steps here are restated, not copied, and cite the pages"
+retrieved = 2026-12-03
+
+[[contacts]]
+id = "e911"
+number = "911"
+dial = "911"
+text = "911"
+source = "s-nyc-text911"
+reviewed = 2026-12-02
+
+[[contacts]]
+id = "lifeline988"
+number = "988"
+dial = "988"
+text = "988"
+source = "s-988"
+reviewed = 2026-12-02
+
+[[contacts]]
+id = "poison"
+number = "1-800-222-1222"
+dial = "18002221222"
+source = "s-poison"
+reviewed = 2026-12-02
+
+[[contacts]]
+id = "nyc311"
+number = "311"
+dial = "311"
+text = "311692"
+source = "s-nyc311"
+reviewed = 2026-12-02
+
+[[contacts]]
+id = "nyc311-outside"
+number = "212-639-9675"
+dial = "2126399675"
+source = "s-nyc311"
+reviewed = 2026-12-02
+
+[[first_aid]]
+id = "call-911"
+source = "s-fema-uha"
+pages = "8-10"
+also = "s-ifrc-2025"
+also_pages = "115-116"
+reviewed = 2026-12-03
+
+[[first_aid]]
+id = "stay-safe"
+source = "s-fema-uha"
+pages = "4, 11-12"
+also = "s-ifrc-2025"
+also_pages = "114-115"
+reviewed = 2026-12-03
+
+[[first_aid]]
+id = "stop-bleeding"
+source = "s-fema-uha"
+pages = "13-16"
+also = "s-ifrc-2025"
+also_pages = "256-257, 260"
+reviewed = 2026-12-03
+
+[[first_aid]]
+id = "position"
+source = "s-fema-uha"
+pages = "17-18"
+also = "s-ifrc-2025"
+also_pages = "152-154, 307-308"
+reviewed = 2026-12-03
+
+[[first_aid]]
+id = "comfort"
+source = "s-fema-uha"
+pages = "19-21"
+also = "s-ifrc-2025"
+also_pages = "115-116, 130, 390"
+reviewed = 2026-12-03
